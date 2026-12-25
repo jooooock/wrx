@@ -42,6 +42,19 @@
     "id": 4,
     "priority": 1,
     "condition": {
+      "urlFilter": "9.30b76ae9.js"
+    },
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/overrides/weread/9.30b76ae9.js"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "condition": {
       "urlFilter": "9.625560b7.js"
     },
     "action": {
@@ -52,7 +65,7 @@
     }
   },
   {
-    "id": 5,
+    "id": 6,
     "priority": 1,
     "condition": {
       "urlFilter": "9.898844ac.js"
@@ -65,7 +78,7 @@
     }
   },
   {
-    "id": 6,
+    "id": 7,
     "priority": 1,
     "condition": {
       "urlFilter": "9.908697d5.js"
@@ -78,7 +91,7 @@
     }
   },
   {
-    "id": 7,
+    "id": 8,
     "priority": 1,
     "condition": {
       "urlFilter": "9.93590946.js"
@@ -87,19 +100,6 @@
       "type": "redirect",
       "redirect": {
         "extensionPath": "/overrides/weread/9.93590946.js"
-      }
-    }
-  },
-  {
-    "id": 8,
-    "priority": 1,
-    "condition": {
-      "urlFilter": "9.9935bd1a.js"
-    },
-    "action": {
-      "type": "redirect",
-      "redirect": {
-        "extensionPath": "/overrides/weread/9.9935bd1a.js"
       }
     }
   },
