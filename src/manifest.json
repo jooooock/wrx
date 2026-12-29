@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "魏如雪",
   "description": "电子书采集工具，目前仅支持微信读书",
-  "version": "0.1.1.2",
+  "version": "0.1.1.3",
   "permissions": [
     "declarativeNetRequest",
     "declarativeNetRequestFeedback",
@@ -82,10 +82,10 @@
         "/overrides/weread/9.30b76ae9.js",
         "/overrides/weread/9.625560b7.js",
         "/overrides/weread/9.898844ac.js",
-        "/overrides/weread/9.908697d5.js",
         "/overrides/weread/9.93590946.js",
         "/overrides/weread/9.c00d47c2.js",
         "/overrides/weread/9.cab69770.js",
+        "/overrides/weread/9.cfa7f14d.js",
         "/overrides/weread/9.f252b488.js"
       ]
     }
